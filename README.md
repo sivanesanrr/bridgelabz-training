@@ -12,3 +12,4 @@ Daily practice and assignments from the Capgemini training.
 
 | Date | Branch | Topic | Notes |
 | --- | --- | --- | --- |
+| 26-12-2026 | `feature/ProgrammingElements` | Programming Elements Level 1, 2 lab practice | None |
