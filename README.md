@@ -10,7 +10,9 @@ Daily practice and assignments from the Capgemini training.
 
 ## Daily log
 
-| Date | Branch | Topic | Notes |
+| Date | Branch | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 26-12-2026 | `feature/ProgrammingElements` | Programming Elements Level 1, 2 lab practice | None |
-| 26-12-2026 | `feature/ControlFlow` | Control Flow Level 1, 2, 3 lab practice | None |
+| 21-12-2026 | `feature/programming-element` | Practice programs | None |
+| 22-12-2026 | `feature/programming-element` | Level 1 Level 2 Practice Programs | None |
+| 23-12-2026 | `feature/control-flow` | Level 1 Level 2 Practice Programs | None |
+| 24-12-2026 | `feature/control-flow` | Level 3 Practice Programs | None |
